@@ -36,7 +36,7 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:v
 <p>This is kept in your browser's extension storage on your computer.</p>
 <h2>Where it goes</h2>
 <ul>
-<li><strong>Google Drive (only if you connect it):</strong> UniTab saves a copy of your tab lists in a hidden app folder in your own Google Drive. Only UniTab can see that folder. UniTab asks Google only for access to that folder (<code>drive.appdata</code>), not to your other files.</li>
+<li><strong>Google Drive (only if you connect it):</strong> UniTab saves a copy of your tab lists in a "UniTab backups" folder in your own Google Drive, which you can open in Drive. UniTab asks Google only for access to files it creates itself (<code>drive.file</code>), so it cannot see or change any of your other files.</li>
 <li><strong>Notion (only if you set it up):</strong> UniTab adds a row for each saved tab to a database in your own Notion workspace, using the integration you created.</li>
 <li><strong>New tab photos:</strong> UniTab's new tab page downloads photos from picsum.photos, which serves photos from Unsplash. If you add your own Unsplash key and choose photo categories, UniTab asks Unsplash (api.unsplash.com) for photos of those categories instead, using your key. These requests contain no tab or account data; like any website, picsum.photos and Unsplash see your IP address. Your Unsplash key stays on your computer.</li>
 <li><strong>Fonts:</strong> UniTab's pages load the Figtree and JetBrains Mono fonts from Google Fonts (fonts.googleapis.com). That request contains no tab or account data.</li>
@@ -45,7 +45,7 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:v
 <h2>Removing your data</h2>
 <ul>
 <li>Uninstalling UniTab deletes everything it stored on your computer.</li>
-<li>To delete the Google Drive copy, open Google Drive → Settings → Manage apps → UniTab → Delete hidden app data.</li>
+<li>To delete the Google Drive copy, delete the "UniTab backups" folder in Google Drive.</li>
 <li>To delete the Notion copy, delete the "UniTab backup" database in Notion and remove the integration.</li>
 </ul>
 <h2>Contact</h2>
